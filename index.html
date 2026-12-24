@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Dico-mental</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a href="#concept-search" class="skip-link visually-hidden">Aller à la recherche</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1><a href="./" class="brand-link" id="reset-home">Dico-mental</a></h1>
+      <p class="tagline">Accroches courtes et analogies concrètes pour une mémorisation rapide.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <search class="search-panel">
+      <form id="search-form" novalidate>
+        <div class="search-label-row">
+          <label for="concept-search" class="search-label">Rechercher un concept</label>
+          <span id="search-hint" class="search-hint">Appuyez sur <kbd>/</kbd> pour rechercher · <kbd>Échap</kbd> pour effacer</span>
+        </div>
+
+        <div class="search-bar">
+          <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input
+            type="search"
+            id="concept-search"
+            name="q"
+            class="search-input"
+            placeholder="Tapez un concept, une accroche ou une analogie (ex. RAG, projecteur, USB-C)…"
+            aria-describedby="search-hint"
+            enterkeyhint="search"
+            spellcheck="false"
+          >
+          <button type="button" id="clear-search" class="clear-button" hidden aria-label="Effacer la recherche">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+          <button type="submit" class="submit-button">Rechercher</button>
+        </div>
+      </form>
+
+      <div id="domain-filters" class="domain-filters" role="group" aria-label="Filtrer par domaine" hidden></div>
+    </search>
+
+    <div id="error-banner" class="notice-banner" role="alert" hidden></div>
+
+    <div class="status-row">
+      <p id="search-status" class="status-text">Chargement des concepts…</p>
+      <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+    </div>
+
+    <section id="quick-picks" class="quick-picks" hidden>
+      <h2 class="section-heading">Tous les concepts</h2>
+      <ul id="concept-chips" class="chip-list" role="list"></ul>
+    </section>
+
+    <section id="results-section" class="results-section">
+      <h2 id="results-heading" class="visually-hidden">Concepts correspondants</h2>
+      <div id="results-list" class="results-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-meta">Chargé directement depuis vos fichiers Markdown.</p>
+    </div>
+  </footer>
+</body>
+</html>
