@@ -22,21 +22,21 @@
 
 - **Accroche :** Peser ce qui compte
 - **Analogie :** Comme un régisseur de théâtre qui braque son projecteur sur le comédien qui aide à comprendre la réplique qu'on vient d'entendre. Même si l'indice important est apparu trois scènes plus tôt, au fond de la scène, le projecteur y saute directement au lieu d'illuminer chaque comédien un par un.
-- **Apport clé :** Aide une IA à comprendre ce que veut vraiment dire un mot ou un détail en le reliant directement aux bons indices, où qu'ils soient dans le message—le tout en une seule passe.
+- **Apport clé :** Aide une IA à comprendre ce que signifie vraiment un mot ou un détail en le reliant directement aux bons indices, où qu'ils soient dans le message — le tout en une seule passe.
 - **À ne pas confondre avec :** **Fenêtre de contexte** — la fenêtre de contexte est la quantité totale de texte qu'une IA peut garder « en tête » à la fois, tandis que l'attention décide quels morceaux, parmi ceux-là, comptent vraiment maintenant.
 
 ## Embeddings
 
 - **Accroche :** Le sens comme coordonnées
 - **Analogie :** Comme placer chaque livre d'une immense bibliothèque sur un plan où les livres qui parlent des mêmes idées se retrouvent côte à côte, même si leurs titres utilisent des mots totalement différents. Pour trouver des idées proches, on regarde les endroits voisins sur le plan au lieu de comparer les orthographes exactes.
-- **Apport clé :** Permet à un ordinateur de mesurer à quel point deux idées se ressemblent—mots, images, code ou sons—simplement en comparant la distance entre leurs coordonnées sur le plan.
+- **Apport clé :** Permet à un ordinateur de mesurer à quel point deux idées se ressemblent — mots, images, code ou sons — simplement en comparant la distance entre leurs coordonnées sur le plan.
 - **À ne pas confondre avec :** **Tokens** — les tokens sont les petits morceaux numérotés en lesquels une IA découpe le texte (comme des briques Lego), tandis que les embeddings sont les coordonnées qui capturent ce que ces morceaux veulent vraiment dire.
 
 ## RAG
 
 - **Accroche :** Chercher avant de répondre
 - **Analogie :** Comme passer un examen à livre ouvert où l'on tourne directement aux bonnes pages avant de répondre à chaque question, au lieu de deviner de mémoire. C'est toujours votre cerveau qui rédige la réponse, mais les faits viennent de vraies pages posées devant vous.
-- **Apport clé :** Garde les réponses d'une IA exactes, à jour et appuyées sur des documents privés ou changeants—sans devoir ré-entraîner l'IA à partir de zéro.
+- **Apport clé :** Garde les réponses d'une IA exactes, à jour et appuyées sur des documents privés ou changeants — sans devoir ré-entraîner l'IA à partir de zéro.
 - **À ne pas confondre avec :** **Fine-Tuning** — le fine-tuning ré-entraîne l'IA pour que les nouvelles habitudes deviennent une partie de sa mémoire, tandis que le RAG laisse l'IA telle quelle et lui tend des notes de référence au moment où vous posez la question.
 
 ## MCP
@@ -49,8 +49,8 @@
 ## Skills
 
 - **Accroche :** Mode d'emploi à la demande
-- **Analogie :** Comme un cuisinier polyvalent qui regarde une commande et ne sort la fiche recette du chef spécialiste que lorsqu'on commande ce plat—avec les étapes de préparation, les astuces de cuisson et le dressage. Il n'a pas mémorisé chaque spécialité à l'avance ; il sort le bon mode d'emploi au moment où on en a besoin.
-- **Apport clé :** Emballe des instructions d'expert étape par étape pour qu'une IA réussisse des tâches délicates de façon fiable, sans devoir intégrer chaque règle dans ses instructions en permanence.
+- **Analogie :** Comme un cuisinier polyvalent qui regarde une commande et ne sort la fiche recette du chef spécialiste que lorsqu'on commande ce plat — avec les étapes de préparation, les astuces de cuisson et le dressage. Il n'a pas mémorisé chaque spécialité à l'avance ; il sort le bon mode d'emploi au moment où on en a besoin.
+- **Apport clé :** Regroupe des instructions d'expert étape par étape pour qu'une IA réussisse des tâches délicates de façon fiable, sans devoir intégrer chaque règle dans ses instructions en permanence.
 - **À ne pas confondre avec :** **MCP** — MCP donne à la cuisine ses outils et ses ingrédients (*ce que* l'IA peut atteindre), tandis que les Skills sont les fiches recettes (*comment* bien faire le travail).
 
 ## Harness
@@ -71,8 +71,8 @@
 
 - **Accroche :** Ancré dans le réel
 - **Analogie :** Comme un journaliste qui appuie chaque affirmation de son article sur un vrai document, une photo ou une citation directe au lieu d'écrire de mémoire. Peu importe à quel point le récit sonne bien, chaque fait reste attaché à une preuve que vous pouvez réellement vérifier.
-- **Apport clé :** Garde les réponses d'une IA ancrées dans des faits réels et vérifiables—ça réduit les affirmations inventées et ça rend facile la vérification de la source d'une réponse.
-- **À ne pas confondre avec :** **RAG** — le RAG est une technique précise (*chercher* dans des documents externes), tandis que le grounding est l'objectif plus large d'attacher les réponses à des preuves du monde réel—que ce soit via le RAG, la recherche web, des calculatrices ou des données de capteurs en direct.
+- **Apport clé :** Garde les réponses d'une IA ancrées dans des faits réels et vérifiables — ça réduit les affirmations inventées et facilite la vérification des sources.
+- **À ne pas confondre avec :** **RAG** — le RAG est une technique précise (*chercher* dans des documents externes), tandis que le grounding est l'objectif plus large d'attacher les réponses à des preuves du monde réel — que ce soit via le RAG, la recherche web, des calculatrices ou des données de capteurs en direct.
 
 ## Sandbox
 
@@ -85,12 +85,12 @@
 
 - **Accroche :** Exécuter l'IA entraînée
 - **Analogie :** Comme un pianiste qui donne un concert après des mois de pratique. La pratique, c'est là qu'il a appris à jouer ; le concert, c'est simplement utiliser ces compétences déjà apprises pour jouer la musique devant soi.
-- **Apport clé :** Transforme une IA terminée en quelque chose d'utile—générer des réponses, des traductions, des images ou des prédictions chaque fois que vous lui donnez une nouvelle entrée.
+- **Apport clé :** Transforme une IA fraîchement entraînée en quelque chose d'utile — générer des réponses, des traductions, des images ou des prédictions chaque fois que vous lui donnez une nouvelle entrée.
 - **À ne pas confondre avec :** **Entraînement** (et **Fine-Tuning**) — l'entraînement est le temps de pratique où l'IA apprend et change réellement, tandis que l'inférence est le moment du spectacle où elle reste figée et utilise ce qu'elle a déjà appris pour vous répondre.
 
 ## Hallucination
 
 - **Accroche :** Inventer avec assurance
-- **Analogie :** Comme un acteur d'improvisation à qui on pose une question sur un livre qu'il n'a jamais lu, et qui invente avec fluidité des rebondissements, des noms de personnages et des citations sans marquer un temps d'arrêt. Il a l'air sûr à 100 % parce que son but est de faire avancer la scène, pas de vérifier ce qui est vrai.
-- **Apport clé :** Savoir que ça arrive change votre façon d'utiliser l'IA—vous traitez les réponses fluides et assurées comme un brouillon, jusqu'à les avoir revérifiées avec de vraies sources, des outils ou des tests.
+- **Analogie :** Comme un acteur d'improvisation à qui on pose une question sur un livre qu'il n'a jamais lu, et qui invente avec fluidité des rebondissements, des noms de personnages et des citations sans marquer un temps d'arrêt. Il a l'air sûr de lui à 100 % parce que son but est de faire avancer la scène, pas de vérifier ce qui est vrai.
+- **Apport clé :** Savoir que ça arrive change votre façon d'utiliser l'IA — vous traitez les réponses fluides et assurées comme un brouillon, jusqu'à ce que vous les ayez vérifiées avec de vraies sources, des outils ou des tests.
 - **À ne pas confondre avec :** **Mensonge** — mentir, c'est connaître la vérité et choisir de la cacher volontairement, tandis qu'une IA qui hallucine n'a aucune intention de vous tromper : elle devine juste les mots qui sonnent le plus naturels, même quand ils sont faux.
