@@ -1,6 +1,6 @@
 # Dico-mental
 
-Une bibliothèque de référence personnelle pour des concepts complexes distillés en **accroches de 3 à 5 mots** et **analogies concrètes**—conçue pour une mémorisation rapide et des frontières mentales claires.
+Une bibliothèque de référence personnelle pour des concepts complexes distillés en **accroches de 3 à 5 mots** et **analogies concrètes** — conçue pour une mémorisation rapide et des frontières mentales claires.
 
 ## Format des fiches
 
@@ -14,7 +14,7 @@ Chaque fiche de concept suit la même structure en quatre parties :
 ## Conventions
 
 1. Garder chaque accroche entre 3 et 5 mots et résistante aux cas limites.
-2. Écrire dans un français simple et courant, accessible aux ados et aux grands débutants—sans jargon inexpliqué, et sans parler au lecteur comme à un enfant.
+2. Écrire dans un français simple et naturel, accessible aux ados et aux grands débutants — sans jargon inexpliqué, et sans parler au lecteur comme à un enfant. Employer le registre « on » / impersonnel, des phrases courtes et des ouvertures variées (ne pas commencer chaque analogie par « Comme »).
 3. Tenir à jour le tableau récapitulatif en haut de chaque fichier domaine (et le tableau `Domaines` ci-dessous) à chaque ajout ou modification d'un concept.
 
 ## Domaines
