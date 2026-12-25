@@ -237,7 +237,7 @@
 
 - **Accroche :** Personnaliser les actions héritées
 - **Analogie :** On hérite de la recette familiale de crêpes, mais on remplace l'étape de la pâte par sa version secrète pour les rendre plus moelleuses. Le nom de l'action ne change pas ; c'est le résultat qui devient le nôtre.
-- **Apport clé :** Les classes enfants gardent la structure parente tout en adaptant certaines actions à leur façon. C'est un fait de structure du code, visible en lisant les classes ; sa conséquence à l'exécution s'appelle le **Polymorphisme**.
+- **Apport clé :** Les classes enfants gardent la structure parente tout en adaptant certaines actions à leur façon. C'est un fait de structure du code, visible en lisant les classes ; elle **permet** le **Polymorphisme** : à l'exécution, c'est lui qu'on observe quand l'appel passe par le type parent.
 - **À ne pas confondre avec :** **Surcharge**. La surcharge ajoute des options d'entrée sous le même nom dans une classe. La redéfinition remplace l'action du parent par celle de l'enfant — le mécanisme qui alimente le **Polymorphisme**.
 
 ## Synchronisation
