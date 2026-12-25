@@ -1,6 +1,6 @@
 ---
 name: add-concept
-description: Ajouter un nouveau concept au dictionnaire personnel d accroches courtes et d analogies
+description: Ajouter un nouveau concept au dictionnaire personnel d'accroches courtes et d'analogies
 ---
 
 Ajouter un nouveau concept au dictionnaire personnel en suivant ces étapes dans l'ordre :
@@ -27,6 +27,6 @@ Ajouter un nouveau concept au dictionnaire personnel en suivant ces étapes dans
 
 5. **Mettre à jour le fichier domaine et le README :**
    - Une fois approuvé, insérer la nouvelle ligne dans le tableau récapitulatif en haut du fichier domaine cible.
-   - Ajouter le bloc complet de la fiche en bas du fichier domaine cible, en préservant une spacing Markdown propre.
+   - Ajouter le bloc complet de la fiche en bas du fichier domaine cible, en préservant un espacement Markdown propre.
    - Mettre à jour le tableau `Domaines` dans `README.md` pour inclure le nouveau concept (et ajouter une nouvelle ligne de domaine si un nouveau fichier domaine a été créé).
    - Montrer à l'utilisateur un résumé concis des fichiers mis à jour et de la fiche.
