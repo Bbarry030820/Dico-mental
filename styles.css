@@ -45,6 +45,10 @@
     list-style: none;
   }
 
+  [hidden] {
+    display: none !important;
+  }
+
   button,
   input {
     font: inherit;
@@ -269,7 +273,12 @@
 
   .search-panel {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
+
+    & > form {
+      min-inline-size: 0;
+    }
   }
 
   .search-label-row {
@@ -735,6 +744,20 @@
     padding-block: var(--space-4);
     color: var(--text-muted);
     font-size: 0.85rem;
+  }
+
+  @media (max-width: 30rem) {
+    .search-bar {
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1 1 8rem;
+    }
+
+    .submit-button {
+      flex: 1 0 100%;
+    }
   }
 
   @media (pointer: coarse) {
