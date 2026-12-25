@@ -1,6 +1,6 @@
 # Dico-mental — contexte pour les agents
 
-Dico personnel de concepts techniques en français, écrit pour **comprendre** (pas pour consultation rapide). 46 fiches réparties en 3 domaines : `ia/`, `informatique/`, `java/`.
+Dico personnel de concepts techniques en français, écrit pour **comprendre** (pas pour consultation rapide). 56 fiches réparties en 4 domaines : `ia/`, `informatique/`, `java/`, `design-patterns/`.
 
 ## À lire avant toute édition de fiche
 
