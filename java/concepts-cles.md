@@ -9,7 +9,7 @@
 | [Objet](#objet) | Copie fonctionnelle du plan | Deux voitures du même plan, chacune son klaxon |
 | [Encapsulation](#encapsulation) | Protéger les détails internes | Le volant et les pédales, câblage sous le capot |
 | [Héritage](#héritage) | Réutiliser les traits du parent | La recette de cookies enrichie de pépites de chocolat |
-| [Polymorphisme](#polymorphisme) | Fonction adaptable selon l'objet | Le bouton « Lecture » qui réagit selon l'appareil |
+| [Polymorphisme](#polymorphisme) | Fonction adaptable selon l'objet | Le même ordre « Parle ! » : le chien aboie, le chat miaule |
 | [Interface](#interface) | Contrat d'actions partagé | La prise murale standard pour des appareils différents |
 | [Exception](#exception) | Alerte d'erreur interceptable | Le détecteur de fumée et son plan d'évacuation |
 | [Ramasse-miettes](#ramasse-miettes) | Nettoyage mémoire automatique | Le commis qui débarrasse les assiettes vides |
@@ -75,7 +75,7 @@
 ## Polymorphisme
 
 - **Accroche :** Fonction adaptable selon l'objet
-- **Analogie :** Un même bouton « Lecture » sur un lecteur de musique, une appli vidéo ou un jeu ne déclenche pas la même chose. On appuie une fois, et chaque appareil répond à sa façon.
+- **Analogie :** Un dresseur donne le même ordre « Parle ! » à trois animaux : le chien aboie, le chat miaule, le perroquet répète des mots. L'ordre est identique, mais chacun répond selon sa nature. En Java, c'est pareil : on appelle la même méthode sur des objets différents, et c'est l'objet réel qui décide de la réponse.
 - **Apport clé :** Un seul morceau de code propre fonctionne avec de nombreux types d'objets, y compris ceux ajoutés plus tard.
 - **À ne pas confondre avec :** **Héritage**. L'héritage dit d'où une classe tire ses traits. Le polymorphisme dit comment des classes différentes répondent à la même commande, chacune à sa manière.
 
