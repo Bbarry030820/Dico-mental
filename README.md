@@ -24,6 +24,7 @@ Chaque fiche de concept suit la même structure en quatre parties :
 | IA | [ia/concepts-cles.md](ia/concepts-cles.md) | Attention, Embeddings, RAG, MCP, Skills, Harness, Fine-Tuning, Grounding, Sandbox, Inférence, Hallucination |
 | Informatique | [informatique/concepts-cles.md](informatique/concepts-cles.md) | Récursivité, Hachage, Notation Big-O, Cache, Concurrence |
 | Java | [java/concepts-cles.md](java/concepts-cles.md) | JVM, Classe, Objet, Encapsulation, Héritage, Polymorphisme, Interface, Exception, Ramasse-miettes, Génériques, Classe abstraite, Constructeur, Statique, Package, Collections, Lambda, Stream, Optional, Thread, Annotation, Bytecode, Type primitif, Final, Enum, Record, Immutabilité, Pool de chaînes, Surcharge, Redéfinition, Synchronisation |
+| Design Patterns | [design-patterns/concepts-cles.md](design-patterns/concepts-cles.md) | Singleton, Factory Method, Builder, Adapter, Decorator, Facade, Proxy, Observer, Strategy, Template Method |
 
 ## Interface de recherche
 
