@@ -29,7 +29,7 @@
 | [Final](#final) | Verrouillé contre les modifications | Le marqueur permanent plutôt que le crayon |
 | [Enum](#enum) | Liste de choix fixe | Le QCM où seules les cases prévues sont noircissables |
 | [Record](#record) | Transporteur de données instantané | Le billet de concert pré-imprimé |
-| [Immutabilité](#immutabilité) | Inchangable après création | Le livre imprimé qu'on ne modifie pas en le lisant |
+| [Immutabilité](#immutabilité) | Inchangeable après création | Le livre imprimé qu'on ne modifie pas en le lisant |
 | [Pool de chaînes](#pool-de-chaînes) | Réutilisation de texte partagée | Le dictionnaire commun de la bibliothèque de l'école |
 | [Surcharge](#surcharge) | Un nom, plusieurs versions | Le guichet unique qui traite lettre, colis ou mandat |
 | [Redéfinition](#redéfinition) | Personnaliser les actions héritées | La recette familiale de crêpes adaptée à sa façon |
@@ -214,7 +214,7 @@
 
 ## Immutabilité
 
-- **Accroche :** Inchangable après création
+- **Accroche :** Inchangeable après création
 - **Analogie :** Un livre imprimé ne se modifie pas pendant qu'on le lit. Pour une version à jour, on imprime une nouvelle édition, et l'ancien exemplaire reste intact — contrairement au tableau blanc qu'on efface.
 - **Apport clé :** Disparition des bugs sournois où une partie du programme modifie des données qu'une autre est en train d'utiliser, surtout entre threads.
 - **À ne pas confondre avec :** **Encapsulation**. L'encapsulation cache les pièces internes derrière des portes contrôlées, qui peuvent encore autoriser des modifications. L'immutabilité retire carrément la possibilité de modifier après construction.

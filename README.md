@@ -1,6 +1,6 @@
 # Dico-mental
 
-Une bibliothèque de référence personnelle pour des concepts complexes distillés en **accroches de 3 à 5 mots** et **analogies concrètes** — conçue pour une mémorisation rapide et des frontières mentales claires.
+Une bibliothèque personnelle de concepts complexes distillés en **accroches de 3 à 5 mots** et **analogies concrètes** — conçue pour comprendre en profondeur et poser des frontières mentales claires.
 
 ## Format des fiches
 
