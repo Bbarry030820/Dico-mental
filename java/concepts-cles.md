@@ -9,7 +9,7 @@
 | [Objet](#objet) | Copie fonctionnelle du plan | Deux voitures du même plan, chacune son klaxon |
 | [Encapsulation](#encapsulation) | Protéger les détails internes | Le volant et les pédales, câblage sous le capot |
 | [Héritage](#héritage) | Réutiliser les traits du parent | La recette de cookies enrichie de pépites de chocolat |
-| [Polymorphisme](#polymorphisme) | Actions communes et flexibles | Le bouton « Lecture » qui réagit selon l'appareil |
+| [Polymorphisme](#polymorphisme) | Fonction adaptable selon l'objet | Le même ordre « Parle ! » : le chien aboie, le chat miaule |
 | [Interface](#interface) | Contrat d'actions partagé | La prise murale standard pour des appareils différents |
 | [Exception](#exception) | Alerte d'erreur interceptable | Le détecteur de fumée et son plan d'évacuation |
 | [Ramasse-miettes](#ramasse-miettes) | Nettoyage mémoire automatique | Le commis qui débarrasse les assiettes vides |
@@ -74,8 +74,8 @@
 
 ## Polymorphisme
 
-- **Accroche :** Actions communes et flexibles
-- **Analogie :** Un même bouton « Lecture » sur un lecteur de musique, une appli vidéo ou un jeu ne déclenche pas la même chose. On appuie une fois, et chaque appareil répond à sa façon.
+- **Accroche :** Fonction adaptable selon l'objet
+- **Analogie :** Un dresseur donne le même ordre « Parle ! » à trois animaux : le chien aboie, le chat miaule, le perroquet répète des mots. L'ordre est identique, mais chacun répond selon sa nature. En Java, c'est pareil : on appelle la même méthode sur des objets différents, et c'est l'objet réel qui décide de la réponse. La **Redéfinition** est souvent le mécanisme qui rend cette scène possible ; le polymorphisme, c'est ce qu'on observe à l'exécution.
 - **Apport clé :** Un seul morceau de code propre fonctionne avec de nombreux types d'objets, y compris ceux ajoutés plus tard.
 - **À ne pas confondre avec :** **Héritage**. L'héritage dit d'où une classe tire ses traits. Le polymorphisme dit comment des classes différentes répondent à la même commande, chacune à sa manière.
 
@@ -237,7 +237,7 @@
 
 - **Accroche :** Personnaliser les actions héritées
 - **Analogie :** On hérite de la recette familiale de crêpes, mais on remplace l'étape de la pâte par sa version secrète pour les rendre plus moelleuses. Le nom de l'action ne change pas ; c'est le résultat qui devient le nôtre.
-- **Apport clé :** Les classes enfants gardent la structure parente tout en adaptant certaines actions à leur façon.
+- **Apport clé :** Les classes enfants gardent la structure parente tout en adaptant certaines actions à leur façon. C'est un fait de structure du code, visible en lisant les classes ; elle **permet** le **Polymorphisme** : à l'exécution, c'est lui qu'on observe quand l'appel passe par le type parent.
 - **À ne pas confondre avec :** **Surcharge**. La surcharge ajoute des options d'entrée sous le même nom dans une classe. La redéfinition remplace l'action du parent par celle de l'enfant — le mécanisme qui alimente le **Polymorphisme**.
 
 ## Synchronisation
