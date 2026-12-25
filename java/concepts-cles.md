@@ -13,7 +13,7 @@
 | [Interface](#interface) | Contrat d'actions partagé | La prise murale standard pour des appareils différents |
 | [Exception](#exception) | Alerte d'erreur interceptable | Le détecteur de fumée et son plan d'évacuation |
 | [Ramasse-miettes](#ramasse-miettes) | Nettoyage mémoire automatique | Le commis qui débarrasse les assiettes vides |
-| [Génériques](#génériques) | Gabarits typés réutilisables | La boîte étiquetée qui refuse les mauvais objets |
+| [Génériques](#génériques) | Réutilisable sans mélange de types | La boîte étiquetée qui refuse les mauvais objets |
 | [Classe abstraite](#classe-abstraite) | Plan parent incomplet | Le modèle de fiche à compléter par chaque enseignant |
 | [Constructeur](#constructeur) | Initialisation du nouvel objet | L'assistant de configuration du téléphone neuf |
 | [Statique](#statique) | Une copie partagée | Le tableau d'affichage unique du terrain de basket |
@@ -102,10 +102,10 @@
 
 ## Génériques
 
-- **Accroche :** Gabarits typés réutilisables
+- **Accroche :** Réutilisable sans mélange de types
 - **Analogie :** Une boîte étiquetée « Livres » refuse qu'on y jette un parapluie mouillé. On conçoit la boîte une fois, et Java vérifie qu'elle ne contient que le type annoncé sur l'étiquette.
 - **Apport clé :** Une seule classe ou méthode réutilisable fonctionne pour n'importe quel type, et les mélanges de types sont attrapés avant l'exécution.
-- **À ne pas confondre avec :** **Polymorphisme**. Le polymorphisme fait partager une même action à des types différents pendant l'exécution. Les génériques sont des gabarits à trous : le type est verrouillé à l'avance pour éviter tout mélange.
+- **À ne pas confondre avec :** **Polymorphisme**. Le polymorphisme fait partager une même action à des types différents pendant l'exécution. Les génériques, ce sont des boîtes dont on fixe le type à l'avance : plus question d'y mélanger n'importe quoi.
 
 ## Classe abstraite
 
