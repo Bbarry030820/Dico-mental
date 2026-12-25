@@ -31,7 +31,7 @@
 | [Record](#record) | Transporteur de données instantané | Le billet de concert pré-imprimé |
 | [Immutabilité](#immutabilité) | Inchangable après création | Le livre imprimé qu'on ne modifie pas en le lisant |
 | [Pool de chaînes](#pool-de-chaînes) | Réutilisation de texte partagée | Le dictionnaire commun de la bibliothèque de l'école |
-| [Surcharge](#surcharge) | Plusieurs versions d'entrée | Le bouton « Café » qui s'adapte à la tasse posée |
+| [Surcharge](#surcharge) | Un nom, plusieurs versions | Le guichet unique qui traite lettre, colis ou mandat |
 | [Redéfinition](#redéfinition) | Personnaliser les actions héritées | La recette familiale de crêpes adaptée à sa façon |
 | [Synchronisation](#synchronisation) | Chacun son tour en sécurité | Les toilettes monoplace avec verrou |
 
@@ -228,8 +228,8 @@
 
 ## Surcharge
 
-- **Accroche :** Plusieurs versions d'entrée
-- **Analogie :** Une machine à café avec un seul bouton « Café » s'adapte à la tasse posée : espresso, mug ou thermos. On retient un seul nom d'action comme `print()`, et Java choisit la version qui correspond aux entrées fournies.
+- **Accroche :** Un nom, plusieurs versions
+- **Analogie :** À la poste, un seul guichet affiche « Accueil » : selon ce qu'on pose sur le comptoir — lettre, colis ou mandat — l'employé applique le bon traitement. En Java, c'est pareil : un seul nom de méthode, et la version qui s'exécute dépend des arguments qu'on lui passe.
 - **Apport clé :** Les noms de méthodes restent naturels, sans bricolages comme `addTwoInts()` et `addThreeDecimals()`.
 - **À ne pas confondre avec :** **Redéfinition**. La surcharge crée plusieurs versions dans la même **Classe** pour des entrées différentes. La redéfinition, c'est une classe enfant qui remplace une méthode héritée aux entrées identiques.
 
