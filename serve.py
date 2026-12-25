@@ -46,7 +46,7 @@ def discover_markdown_files() -> list[dict[str, str]]:
 
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)
-        if rel.name.lower() == "readme.md":
+        if rel.name.lower() in ("readme.md", "agents.md"):
             continue
         if any(part.startswith(".") or part in IGNORED_DIRS for part in rel.parts):
             continue
