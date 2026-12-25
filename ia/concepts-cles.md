@@ -9,7 +9,7 @@
 | [RAG](#rag) | Chercher avant de répondre | Examen avec le cours autorisé |
 | [MCP](#mcp) | Standard de connexion universel | L'USB-C des applications d'IA |
 | [Skills](#skills) | Mode d'emploi à la demande | La fiche recette du spécialiste, sortie à la commande |
-| [Harness](#harness) | Exécute, guide et limite | Le cockpit autour du réacteur d'avion |
+| [Harness](#harness) | Exécute, guide et limite | Le cavalier et les rênes qui guident le cheval |
 | [Fine-Tuning](#fine-tuning) | Entraînement spécialisé supplémentaire | Le médecin qui se spécialise après ses études |
 | [Grounding](#grounding) | Ancré dans le réel | Le journaliste qui appuie chaque fait sur une preuve |
 | [Sandbox](#sandbox) | Environnement isolé et sûr | La boîte à gants scellée du laboratoire |
@@ -56,7 +56,7 @@
 ## Harness
 
 - **Accroche :** Exécute, guide et limite
-- **Analogie :** Un réacteur ne suffit pas à faire voler un avion. Il faut le cockpit : carburant, cartes, limites de vitesse, corrections de cap. Sans lui, de la puissance brute reste sur le tarmac. Avec lui, on va du décollage à l'atterrissage.
+- **Analogie :** Un cheval a de la force, mais il ne choisit pas tout seul où aller. Le cavalier et ses rênes lui donnent une direction, fixent l'allure et l'empêchent de foncer dans un danger. Le harness joue ce rôle autour du modèle : il le guide, le limite et corrige sa route.
 - **Apport clé :** Le harness transforme un modèle brut en assistant fiable : il gère les actions étape par étape, la mémoire, les règles de sécurité et la détection d'erreurs.
 - **À ne pas confondre avec :** **Modèle**. Le modèle est le cerveau qui génère la réponse. Le harness est tout ce qui l'entoure : il lui donne le contexte, branche ses outils, applique les règles de sécurité et le garde sur la bonne voie.
 
