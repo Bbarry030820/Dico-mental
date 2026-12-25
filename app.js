@@ -102,16 +102,16 @@ function parseConceptFile(markdown, fileMeta) {
 
     const hook = current.fields.get('accroche') || '';
     const analogy = current.fields.get('analogie') || '';
-    const corePayoff = current.fields.get('apport clé') || '';
-    const notToBeConfusedWith = current.fields.get('à ne pas confondre avec') || '';
+    const corePayoff = current.fields.get('apport cle') || '';
+    const notToBeConfusedWith = current.fields.get('a ne pas confondre avec') || '';
 
     const extraFields = [];
     for (const [key, value] of current.fields.entries()) {
       if (
         key !== 'accroche' &&
         key !== 'analogie' &&
-        key !== 'apport clé' &&
-        key !== 'à ne pas confondre avec'
+        key !== 'apport cle' &&
+        key !== 'a ne pas confondre avec'
       ) {
         extraFields.push({ label: current.labels.get(key) || key, value });
       }
@@ -173,7 +173,7 @@ function parseConceptFile(markdown, fileMeta) {
     const fieldMatch = trimmed.match(/^[-*]\s+\*\*([^*:]+?):\*\*\s*(.*)$/);
     if (fieldMatch) {
       const label = fieldMatch[1].trim();
-      const key = label.toLowerCase();
+      const key = normalize(label);
       const value = fieldMatch[2].trim();
       current.fields.set(key, value);
       current.labels.set(key, label);
@@ -181,10 +181,10 @@ function parseConceptFile(markdown, fileMeta) {
       continue;
     }
 
-    const colonOutsideMatch = trimmed.match(/^[-*]\s+\*\*([^*]+?)\*\*:\s*(.*)$/);
+    const colonOutsideMatch = trimmed.match(/^[-*]\s+\*\*([^*]+?)\*\*\s*:\s*(.*)$/);
     if (colonOutsideMatch) {
       const label = colonOutsideMatch[1].trim();
-      const key = label.toLowerCase();
+      const key = normalize(label);
       const value = colonOutsideMatch[2].trim();
       current.fields.set(key, value);
       current.labels.set(key, label);
@@ -366,42 +366,88 @@ function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+function buildNormalizedIndexMap(text) {
+  let normalized = '';
+  const map = [];
+
+  for (let i = 0; i < text.length; ) {
+    const codePoint = text.codePointAt(i);
+    const char = String.fromCodePoint(codePoint);
+    const nextI = i + char.length;
+    const stripped = char
+      .toLowerCase()
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '');
+
+    if (!stripped) {
+      if (map.length > 0 && /^[\u0300-\u036f]+$/.test(char)) {
+        map[map.length - 1].end = nextI;
+      }
+    } else {
+      for (const ch of stripped) {
+        normalized += ch;
+        map.push({ start: i, end: nextI });
+      }
+    }
+    i = nextI;
+  }
+
+  return { normalized, map };
+}
+
 function buildHighlightFragment(text, rawQuery) {
   const fragment = document.createDocumentFragment();
   const rawTerms = rawQuery
     .trim()
     .split(/\s+/)
-    .map((term) => term.replace(/^[^a-z0-9]+|[^a-z0-9]+$/gi, ''))
+    .map((term) =>
+      term
+        .toLowerCase()
+        .normalize('NFKD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '')
+    )
     .filter((term) => term.length >= 2);
 
   const normTokens = normalize(rawQuery)
     .split(/\s+/)
     .filter((token) => token.length >= 2);
 
-  const tokens = [...new Set([...rawTerms, ...normTokens].map((t) => t.toLowerCase()))];
+  const tokens = [...new Set([...rawTerms, ...normTokens])];
 
   if (!text || tokens.length === 0) {
     fragment.append(document.createTextNode(text));
     return fragment;
   }
 
+  const { normalized, map } = buildNormalizedIndexMap(text);
   const escaped = tokens
     .sort((a, b) => b.length - a.length)
     .map(escapeRegExp);
 
-  const regex = new RegExp(`(${escaped.join('|')})`, 'gi');
-  const parts = text.split(regex);
+  const regex = new RegExp(escaped.join('|'), 'g');
+  let lastOrigIndex = 0;
+  let match;
 
-  for (let i = 0; i < parts.length; i += 1) {
-    const part = parts[i];
-    if (!part) continue;
-    if (i % 2 === 1) {
-      const mark = document.createElement('mark');
-      mark.textContent = part;
-      fragment.append(mark);
-    } else {
-      fragment.append(document.createTextNode(part));
+  while ((match = regex.exec(normalized)) !== null) {
+    const startNorm = match.index;
+    const endNorm = match.index + match[0].length - 1;
+    const origStart = map[startNorm].start;
+    const origEnd = map[endNorm].end;
+
+    if (origStart < lastOrigIndex) continue;
+
+    if (origStart > lastOrigIndex) {
+      fragment.append(document.createTextNode(text.slice(lastOrigIndex, origStart)));
     }
+    const mark = document.createElement('mark');
+    mark.textContent = text.slice(origStart, origEnd);
+    fragment.append(mark);
+    lastOrigIndex = origEnd;
+  }
+
+  if (lastOrigIndex < text.length) {
+    fragment.append(document.createTextNode(text.slice(lastOrigIndex)));
   }
 
   return fragment;
@@ -418,7 +464,7 @@ function resolveCrosslink(rawName, currentConcept = null) {
     if (sameDomain) return sameDomain;
   }
 
-  return candidates.find((c) => !currentConcept || c.id !== currentConcept.id) || candidates[0];
+  return candidates.find((c) => !currentConcept || c.id !== currentConcept.id) || null;
 }
 
 function renderInlineMarkdown(
@@ -623,6 +669,11 @@ function createConceptCard(concept, rawQuery) {
   header.append(titleGroup, copyButton);
   article.append(header);
 
+  const crosslinkOptions = {
+    enableCrosslinks: true,
+    currentConcept: concept,
+  };
+
   if (concept.hook) {
     const hookBox = document.createElement('div');
     hookBox.className = 'hook-callout';
@@ -633,7 +684,7 @@ function createConceptCard(concept, rawQuery) {
 
     const hookValue = document.createElement('p');
     hookValue.className = 'hook-value';
-    hookValue.append(renderInlineMarkdown(concept.hook, rawQuery));
+    hookValue.append(renderInlineMarkdown(concept.hook, rawQuery, crosslinkOptions));
 
     hookBox.append(hookLabel, hookValue);
     article.append(hookBox);
@@ -643,24 +694,26 @@ function createConceptCard(concept, rawQuery) {
   dl.className = 'concept-fields';
 
   if (concept.analogy) {
-    dl.append(createFieldRow('Analogie', concept.analogy, rawQuery));
+    dl.append(createFieldRow('Analogie', concept.analogy, rawQuery, crosslinkOptions));
   }
   if (concept.corePayoff) {
-    dl.append(createFieldRow('Apport clé', concept.corePayoff, rawQuery));
+    dl.append(createFieldRow('Apport clé', concept.corePayoff, rawQuery, crosslinkOptions));
   }
   if (concept.notToBeConfusedWith) {
     dl.append(
-      createFieldRow('À ne pas confondre avec', concept.notToBeConfusedWith, rawQuery, {
-        enableCrosslinks: true,
-        currentConcept: concept,
-      })
+      createFieldRow(
+        'À ne pas confondre avec',
+        concept.notToBeConfusedWith,
+        rawQuery,
+        crosslinkOptions
+      )
     );
   }
   for (const extra of concept.extraFields) {
-    dl.append(createFieldRow(extra.label, extra.value, rawQuery));
+    dl.append(createFieldRow(extra.label, extra.value, rawQuery, crosslinkOptions));
   }
   if (concept.fallbackText && !dl.children.length) {
-    dl.append(createFieldRow('Notes', concept.fallbackText, rawQuery));
+    dl.append(createFieldRow('Notes', concept.fallbackText, rawQuery, crosslinkOptions));
   }
 
   if (dl.children.length > 0) {
