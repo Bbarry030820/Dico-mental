@@ -749,14 +749,21 @@
   @media (max-width: 30rem) {
     .search-bar {
       flex-wrap: wrap;
+      padding-inline: var(--space-2);
     }
 
     .search-input {
-      flex: 1 1 8rem;
+      flex: 1 1 0;
     }
 
     .submit-button {
       flex: 1 0 100%;
+    }
+  }
+
+  @media (hover: none) and (pointer: coarse) {
+    .search-hint {
+      display: none;
     }
   }
 
