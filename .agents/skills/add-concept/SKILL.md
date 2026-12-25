@@ -14,7 +14,7 @@ Ajouter un nouveau concept au dictionnaire personnel en suivant ces étapes dans
    - Vérifier si le concept existe déjà dans le fichier pour ne pas créer de doublon.
 
 3. **Rédiger la fiche (sans encore écrire) :**
-   - Écrire dans un français simple et courant, accessible aux ados et aux grands débutants (éviter le jargon inexpliqué sans parler au lecteur comme à un enfant).
+   - Écrire dans un français simple et naturel, accessible aux ados et aux grands débutants (éviter le jargon inexpliqué sans parler au lecteur comme à un enfant). Registre « on » / impersonnel, phrases courtes et ouvertures variées.
    - Proposer un brouillon de fiche dans le chat en utilisant exactement ce format :
      - **Accroche :** 3 à 5 mots, fonctionnels et valables même dans les cas limites (éviter les listes de composants).
      - **Analogie :** 1 à 2 phrases reliant le mécanisme central à une situation concrète du quotidien.
