@@ -105,7 +105,7 @@
 - **Accroche :** Réutilisable sans mélange de types
 - **Analogie :** Une boîte étiquetée « Livres » refuse qu'on y jette un parapluie mouillé. On conçoit la boîte une fois, et Java vérifie qu'elle ne contient que le type annoncé sur l'étiquette.
 - **Apport clé :** Une seule classe ou méthode réutilisable fonctionne pour n'importe quel type, et les mélanges de types sont attrapés avant l'exécution.
-- **À ne pas confondre avec :** **Polymorphisme**. Le polymorphisme fait partager une même action à des types différents pendant l'exécution. Les génériques sont des gabarits à trous : le type est verrouillé à l'avance pour éviter tout mélange.
+- **À ne pas confondre avec :** **Polymorphisme**. Le polymorphisme fait partager une même action à des types différents pendant l'exécution. Les génériques, ce sont des boîtes dont on fixe le type à l'avance : plus question d'y mélanger n'importe quoi.
 
 ## Classe abstraite
 
